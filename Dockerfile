@@ -1,4 +1,4 @@
-FROM louislam/uptime-kuma:2.5.12
+FROM louislam/uptime-kuma:2.5.14
 USER root
 
 RUN apt update && \
